@@ -113,4 +113,4 @@ docker build -t aargaugpt-kpi .
 
 ## License
 
-Kanton Aargau – Departement Finanzen und Ressourcen
+MIT
